@@ -1,0 +1,8 @@
+# my portfolio - one ticker per line
+JPM
+KO
+XOM
+PFE
+COST
+TD.TO
+ENB.TO
